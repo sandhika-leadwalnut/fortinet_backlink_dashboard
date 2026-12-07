@@ -1,0 +1,943 @@
+{
+  "meta": {
+    "client": "Fortinet",
+    "reportMonth": "2026-10",
+    "reportDate": "November 10 2026",
+    "periodStart": "December 2025",
+    "periodEnd": "October 2026",
+    "baselineLabel": "Dec'25",
+    "currentLabel": "Oct'26",
+    "baselineMonthAbbr": "Dec",
+    "currentMonthName": "October",
+    "linkName": "fortinet-backlinking-dashboard-october2026",
+    "rankTableMonths": [
+      "Dec'25",
+      "Jan'26",
+      "Feb'26",
+      "Mar'26",
+      "Apr'26",
+      "May'26",
+      "Jun'26",
+      "Jul'26",
+      "Aug'26",
+      "Sep'26",
+      "Oct'26"
+    ],
+    "sourceFile": "2026-10 Backlink Performance Dashboard data.docx",
+    "generatedAt": "2026-11-11T04:50:45"
+  },
+  "kpis": {
+    "urlsTracked": 46,
+    "planTotalBacklinks": 1390,
+    "totalBacklinks": 1170,
+    "keywordsTracked": 82
+  },
+  "daDistribution": [
+    {
+      "name": "DA 30-40",
+      "value": 176
+    },
+    {
+      "name": "DA 41-70",
+      "value": 834
+    },
+    {
+      "name": "DA 71-100",
+      "value": 160
+    }
+  ],
+  "keywordRanking": {
+    "top3": {
+      "baseline": 7,
+      "current": 21
+    },
+    "firstPage": {
+      "baseline": 36,
+      "current": 45
+    }
+  },
+  "overallRankings": [
+    {
+      "name": "Page 1\n(Positions 1-10)",
+      "baseline": 41683,
+      "current": 44298
+    },
+    {
+      "name": "Position 1",
+      "baseline": 6085,
+      "current": 6781
+    },
+    {
+      "name": "Positions 2 & 3",
+      "baseline": 10662,
+      "current": 11859
+    }
+  ],
+  "backlinkGrowth": [
+    {
+      "month": "Jan '26",
+      "totalBacklinks": 50
+    },
+    {
+      "month": "Feb '26",
+      "totalBacklinks": 153
+    },
+    {
+      "month": "Mar '26",
+      "totalBacklinks": 211
+    },
+    {
+      "month": "Apr '26",
+      "totalBacklinks": 285
+    },
+    {
+      "month": "May '26",
+      "totalBacklinks": 390
+    },
+    {
+      "month": "Jun '26",
+      "totalBacklinks": 425
+    },
+    {
+      "month": "Jul '26",
+      "totalBacklinks": 678
+    },
+    {
+      "month": "Aug '26",
+      "totalBacklinks": 816
+    },
+    {
+      "month": "Sep '26",
+      "totalBacklinks": 993
+    },
+    {
+      "month": "Oct '26",
+      "totalBacklinks": 1170
+    }
+  ],
+  "top3Keywords": [
+    {
+      "name": "what is ztna",
+      "change": 4,
+      "rank": 3
+    },
+    {
+      "name": "what is network security",
+      "change": 13,
+      "rank": 2
+    },
+    {
+      "name": "What is SD WAN",
+      "change": 6,
+      "rank": 2
+    },
+    {
+      "name": "sd wan",
+      "change": 3,
+      "rank": 3
+    },
+    {
+      "name": "sase",
+      "change": 5,
+      "rank": 2
+    },
+    {
+      "name": "what is sase",
+      "change": 10,
+      "rank": 1
+    },
+    {
+      "name": "firewall",
+      "change": 4,
+      "rank": 3
+    },
+    {
+      "name": "what is firewall",
+      "change": 5,
+      "rank": 3
+    },
+    {
+      "name": "what is cyber attack",
+      "change": 6,
+      "rank": 2
+    },
+    {
+      "name": "what is ot security",
+      "change": 7,
+      "rank": 1
+    },
+    {
+      "name": "ot security",
+      "change": 7,
+      "rank": 2
+    },
+    {
+      "name": "secure sd wan",
+      "change": 15,
+      "rank": 1
+    },
+    {
+      "name": "what is secops",
+      "change": 21,
+      "rank": 1
+    },
+    {
+      "name": "AI Cybersecurity",
+      "change": 0,
+      "rank": 3
+    },
+    {
+      "name": "role of ai in cybersecurity",
+      "change": 100,
+      "rank": 1
+    },
+    {
+      "name": "Quantum Safe Encryption",
+      "change": 3,
+      "rank": 2
+    },
+    {
+      "name": "cloud security vendors",
+      "change": 6,
+      "rank": 3
+    },
+    {
+      "name": "network monitoring system",
+      "change": 27,
+      "rank": 2
+    },
+    {
+      "name": "Quantum Computing Security",
+      "change": 100,
+      "rank": 1
+    },
+    {
+      "name": "Proxy Firewall",
+      "change": 4,
+      "rank": 2
+    },
+    {
+      "name": "Proxy server",
+      "change": -1,
+      "rank": 2
+    }
+  ],
+  "firstPageKeywords": [
+    {
+      "name": "what is ztna",
+      "change": 4,
+      "rank": 3
+    },
+    {
+      "name": "ZTNA",
+      "change": 9,
+      "rank": 7
+    },
+    {
+      "name": "what is network security",
+      "change": 13,
+      "rank": 2
+    },
+    {
+      "name": "network security",
+      "change": 6,
+      "rank": 7
+    },
+    {
+      "name": "what is cybersecurity",
+      "change": 1,
+      "rank": 10
+    },
+    {
+      "name": "cybersecurity",
+      "change": 6,
+      "rank": 4
+    },
+    {
+      "name": "What is SD WAN",
+      "change": 6,
+      "rank": 2
+    },
+    {
+      "name": "sd wan",
+      "change": 3,
+      "rank": 3
+    },
+    {
+      "name": "sase",
+      "change": 5,
+      "rank": 2
+    },
+    {
+      "name": "what is sase",
+      "change": 10,
+      "rank": 1
+    },
+    {
+      "name": "firewall",
+      "change": 4,
+      "rank": 3
+    },
+    {
+      "name": "what is firewall",
+      "change": 5,
+      "rank": 3
+    },
+    {
+      "name": "what is cyber attack",
+      "change": 6,
+      "rank": 2
+    },
+    {
+      "name": "cyber attack",
+      "change": -1,
+      "rank": 8
+    },
+    {
+      "name": "what is ot security",
+      "change": 7,
+      "rank": 1
+    },
+    {
+      "name": "ot cyber security",
+      "change": -2,
+      "rank": 7
+    },
+    {
+      "name": "ot security",
+      "change": 7,
+      "rank": 2
+    },
+    {
+      "name": "secure sd wan",
+      "change": 15,
+      "rank": 1
+    },
+    {
+      "name": "what is secops",
+      "change": 21,
+      "rank": 1
+    },
+    {
+      "name": "secops",
+      "change": 8,
+      "rank": 6
+    },
+    {
+      "name": "what is ransomware",
+      "change": 2,
+      "rank": 7
+    },
+    {
+      "name": "ransomware",
+      "change": -1,
+      "rank": 8
+    },
+    {
+      "name": "casb",
+      "change": 5,
+      "rank": 5
+    },
+    {
+      "name": "casb security",
+      "change": 13,
+      "rank": 5
+    },
+    {
+      "name": "AI Security",
+      "change": 1,
+      "rank": 7
+    },
+    {
+      "name": "what is ai security",
+      "change": 1,
+      "rank": 6
+    },
+    {
+      "name": "AI Security systems",
+      "change": 1,
+      "rank": 7
+    },
+    {
+      "name": "AI Cybersecurity",
+      "change": 0,
+      "rank": 3
+    },
+    {
+      "name": "role of ai in cybersecurity",
+      "change": 100,
+      "rank": 1
+    },
+    {
+      "name": "Application security definition",
+      "change": 6,
+      "rank": 8
+    },
+    {
+      "name": "Privileged Access Management",
+      "change": 3,
+      "rank": 9
+    },
+    {
+      "name": "PAM",
+      "change": -4,
+      "rank": 9
+    },
+    {
+      "name": "Quantum Safe Encryption",
+      "change": 3,
+      "rank": 2
+    },
+    {
+      "name": "cloud security vendors",
+      "change": 6,
+      "rank": 3
+    },
+    {
+      "name": "cloud security providers",
+      "change": 0,
+      "rank": 5
+    },
+    {
+      "name": "network monitoring system",
+      "change": 27,
+      "rank": 2
+    },
+    {
+      "name": "pqc",
+      "change": 2,
+      "rank": 8
+    },
+    {
+      "name": "Quantum Computing Security",
+      "change": 100,
+      "rank": 1
+    },
+    {
+      "name": "Quantum Key Distribution",
+      "change": -1,
+      "rank": 5
+    },
+    {
+      "name": "Quantum Security",
+      "change": 4,
+      "rank": 4
+    },
+    {
+      "name": "Soar automation",
+      "change": -2,
+      "rank": 4
+    },
+    {
+      "name": "siem products",
+      "change": 2,
+      "rank": 6
+    },
+    {
+      "name": "siem solution",
+      "change": 4,
+      "rank": 7
+    },
+    {
+      "name": "Proxy Firewall",
+      "change": 4,
+      "rank": 2
+    },
+    {
+      "name": "Proxy server",
+      "change": -1,
+      "rank": 2
+    }
+  ],
+  "performanceSummary": [
+    {
+      "url": "ZTNA",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/what-is-ztna",
+      "backlinkGrowth": 34,
+      "paChange": 5,
+      "bestKeywordMove": "ZTNA (+9)",
+      "worstKeywordMove": "what is ztna (-4)"
+    },
+    {
+      "url": "Network Security",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/what-is-network-security",
+      "backlinkGrowth": 27,
+      "paChange": 0,
+      "bestKeywordMove": "what is network security (+13)",
+      "worstKeywordMove": "network security (-6)"
+    },
+    {
+      "url": "Cybersecurity",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/what-is-cybersecurity",
+      "backlinkGrowth": 27,
+      "paChange": 1,
+      "bestKeywordMove": "cybersecurity (+6)",
+      "worstKeywordMove": "what is cybersecurity (-1)"
+    },
+    {
+      "url": "SD-WAN",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/sd-wan-explained",
+      "backlinkGrowth": 39,
+      "paChange": 0,
+      "bestKeywordMove": "What is SD WAN (+6)",
+      "worstKeywordMove": "sd wan (-3)"
+    },
+    {
+      "url": "SASE",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/sase",
+      "backlinkGrowth": 36,
+      "paChange": 0,
+      "bestKeywordMove": "what is sase (+10)",
+      "worstKeywordMove": "sase (-5)"
+    },
+    {
+      "url": "Firewall",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/firewall",
+      "backlinkGrowth": 49,
+      "paChange": 0,
+      "bestKeywordMove": "what is firewall (+5)",
+      "worstKeywordMove": "firewall (-4)"
+    },
+    {
+      "url": "Cyber Attack",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/what-is-cyber-attack",
+      "backlinkGrowth": 1,
+      "paChange": 1,
+      "bestKeywordMove": "what is cyber attack (+6)",
+      "worstKeywordMove": "cyber attack (-1)"
+    },
+    {
+      "url": "OT Security",
+      "urlLink": "https://www.fortinet.com/solutions/industries/scada-industrial-control-systems/what-is-ot-security",
+      "backlinkGrowth": 37,
+      "paChange": 0,
+      "bestKeywordMove": "what is ot security (+7)",
+      "worstKeywordMove": "ot cyber security (-2)"
+    },
+    {
+      "url": "SD-WAN Products",
+      "urlLink": "https://www.fortinet.com/products/sd-wan",
+      "backlinkGrowth": 37,
+      "paChange": 0,
+      "bestKeywordMove": "secure sd wan (+15)",
+      "worstKeywordMove": "SD-WAN solutions (-22)"
+    },
+    {
+      "url": "SecOps",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/what-is-secops",
+      "backlinkGrowth": 39,
+      "paChange": 2,
+      "bestKeywordMove": "what is secops (+21)",
+      "worstKeywordMove": "secops (-8)"
+    },
+    {
+      "url": "Ransomware",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/ransomware",
+      "backlinkGrowth": 2,
+      "paChange": 1,
+      "bestKeywordMove": "what is ransomware (+2)",
+      "worstKeywordMove": "ransomware (-1)"
+    },
+    {
+      "url": "Quantum Security Hub",
+      "urlLink": "https://www.fortinet.com/resources/hubs/quantum-security",
+      "backlinkGrowth": 2,
+      "paChange": 3,
+      "bestKeywordMove": "-",
+      "worstKeywordMove": "-"
+    },
+    {
+      "url": "Cloud Security",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/what-is-cloud-security",
+      "backlinkGrowth": 130,
+      "paChange": 3,
+      "bestKeywordMove": "-",
+      "worstKeywordMove": "cloud security (-11)"
+    },
+    {
+      "url": "CASB",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/casb",
+      "backlinkGrowth": 2,
+      "paChange": 1,
+      "bestKeywordMove": "casb security (+13)",
+      "worstKeywordMove": "casb (-5)"
+    },
+    {
+      "url": "FortiAI",
+      "urlLink": "https://www.fortinet.com/solutions/enterprise-midsize-business/fortiai",
+      "backlinkGrowth": 12,
+      "paChange": 3,
+      "bestKeywordMove": "-",
+      "worstKeywordMove": "-"
+    },
+    {
+      "url": "AI Security",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/ai-security",
+      "backlinkGrowth": 32,
+      "paChange": 1,
+      "bestKeywordMove": "AI Security (+1)",
+      "worstKeywordMove": "what is ai security (-1)"
+    },
+    {
+      "url": "Cyber Threat Intelligence",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/cyber-threat-intelligence",
+      "backlinkGrowth": 12,
+      "paChange": 1,
+      "bestKeywordMove": "Threat Intelligence (+6)",
+      "worstKeywordMove": "-"
+    },
+    {
+      "url": "AI in Cybersecurity",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/artificial-intelligence-in-cybersecurity",
+      "backlinkGrowth": 64,
+      "paChange": 0,
+      "bestKeywordMove": "role of ai in cybersecurity (+100)",
+      "worstKeywordMove": "-"
+    },
+    {
+      "url": "Application Security",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/application-security",
+      "backlinkGrowth": 2,
+      "paChange": 5,
+      "bestKeywordMove": "Application security definition (+6)",
+      "worstKeywordMove": "Application Security (-2)"
+    },
+    {
+      "url": "Cloud Data Protection",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/cloud-data-protection",
+      "backlinkGrowth": 39,
+      "paChange": 4,
+      "bestKeywordMove": "Cloud Data Security (+16)",
+      "worstKeywordMove": "cloud data protection (-7)"
+    },
+    {
+      "url": "PAM",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/privileged-access-management",
+      "backlinkGrowth": 4,
+      "paChange": 0,
+      "bestKeywordMove": "Privileged Access Management (+3)",
+      "worstKeywordMove": "PAM (-4)"
+    },
+    {
+      "url": "Fortinet Homepage",
+      "urlLink": "https://www.fortinet.com/",
+      "backlinkGrowth": 33,
+      "paChange": 1,
+      "bestKeywordMove": "Cybersecurity (+72)",
+      "worstKeywordMove": "-"
+    },
+    {
+      "url": "Quantum Safe Encryption",
+      "urlLink": "https://www.fortinet.com/blog/industry-trends/quantum-safe-encryption-safeguarding-data-for-the-quantum-era",
+      "backlinkGrowth": 17,
+      "paChange": -13,
+      "bestKeywordMove": "Quantum Safe Encryption (+3)",
+      "worstKeywordMove": "-"
+    },
+    {
+      "url": "Cyber Risk",
+      "urlLink": "https://www.fortinet.com/blog/business-and-technology/cyber-risk-is-a-business-risk",
+      "backlinkGrowth": 2,
+      "paChange": 2,
+      "bestKeywordMove": "cyber risk (+2)",
+      "worstKeywordMove": "-"
+    },
+    {
+      "url": "Banking Cybersecurity",
+      "urlLink": "https://www.fortinet.com/blog/industry-trends/cybersecurity-in-banking",
+      "backlinkGrowth": 1,
+      "paChange": 2,
+      "bestKeywordMove": "cybersecurity in banking (+63)",
+      "worstKeywordMove": "-"
+    },
+    {
+      "url": "Best Cloud Security Providers",
+      "urlLink": "https://www.fortinet.com/resources/articles/best-cloud-security-providers",
+      "backlinkGrowth": 17,
+      "paChange": -17,
+      "bestKeywordMove": "cloud security vendors (+6)",
+      "worstKeywordMove": "-"
+    },
+    {
+      "url": "Network Monitoring",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/network-monitoring",
+      "backlinkGrowth": 22,
+      "paChange": 1,
+      "bestKeywordMove": "network monitoring system (+27)",
+      "worstKeywordMove": "network monitoring (-7)"
+    },
+    {
+      "url": "Shor's & Grover's Algorithms",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/shors-grovers-algorithms",
+      "backlinkGrowth": 34,
+      "paChange": 1,
+      "bestKeywordMove": "-",
+      "worstKeywordMove": "grover's algorithm (-95)"
+    },
+    {
+      "url": "Post-Quantum Cryptography",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/post-quantum-cryptography",
+      "backlinkGrowth": 32,
+      "paChange": 5,
+      "bestKeywordMove": "pqc (+2)",
+      "worstKeywordMove": "Post-Quantum Cryptography (-10)"
+    },
+    {
+      "url": "Quantum Computing Security",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/quantum-computing-security",
+      "backlinkGrowth": 18,
+      "paChange": 1,
+      "bestKeywordMove": "Quantum Computing Security (+100)",
+      "worstKeywordMove": "-"
+    },
+    {
+      "url": "Quantum Key Distribution",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/quantum-key-distribution",
+      "backlinkGrowth": 23,
+      "paChange": -17,
+      "bestKeywordMove": "-",
+      "worstKeywordMove": "Quantum Key Distribution (-1)"
+    },
+    {
+      "url": "Quantum Safe Security",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/quantum-safe-security",
+      "backlinkGrowth": 17,
+      "paChange": 5,
+      "bestKeywordMove": "-",
+      "worstKeywordMove": "Quantum Safe Security (-17)"
+    },
+    {
+      "url": "Quantum Security",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/quantum-security",
+      "backlinkGrowth": 21,
+      "paChange": 3,
+      "bestKeywordMove": "Quantum Security (+4)",
+      "worstKeywordMove": "-"
+    },
+    {
+      "url": "Security Operations Center (SOC)",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/what-is-soc",
+      "backlinkGrowth": 12,
+      "paChange": 1,
+      "bestKeywordMove": "-",
+      "worstKeywordMove": "-"
+    },
+    {
+      "url": "Unified SASE",
+      "urlLink": "https://www.fortinet.com/solutions/unified-sase",
+      "backlinkGrowth": 55,
+      "paChange": 7,
+      "bestKeywordMove": "-",
+      "worstKeywordMove": "Unified SASE (-12)"
+    },
+    {
+      "url": "Ruggedized firewall",
+      "urlLink": "https://www.fortinet.com/products/rugged",
+      "backlinkGrowth": 23,
+      "paChange": 0,
+      "bestKeywordMove": "Ruggedized firewall (+74)",
+      "worstKeywordMove": "industrial firewall (-99)"
+    },
+    {
+      "url": "Zero Trust",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/what-is-zero-trust",
+      "backlinkGrowth": 67,
+      "paChange": 0,
+      "bestKeywordMove": "What is Zero Trust (+70)",
+      "worstKeywordMove": "Zero trust (-67)"
+    },
+    {
+      "url": "AI Security Solutions",
+      "urlLink": "https://www.fortinet.com/solutions/ai-security",
+      "backlinkGrowth": 4,
+      "paChange": 1,
+      "bestKeywordMove": "AI Security (+90)",
+      "worstKeywordMove": "-"
+    },
+    {
+      "url": "Cloud Security Services",
+      "urlLink": "https://www.fortinet.com/solutions/cloud-security/enterprise",
+      "backlinkGrowth": 53,
+      "paChange": 4,
+      "bestKeywordMove": "-",
+      "worstKeywordMove": "-"
+    },
+    {
+      "url": "Soar",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/what-is-soar",
+      "backlinkGrowth": 8,
+      "paChange": 0,
+      "bestKeywordMove": "-",
+      "worstKeywordMove": "Soar automation (-2)"
+    },
+    {
+      "url": "SIEM",
+      "urlLink": "https://www.fortinet.com/products/siem/fortisiem",
+      "backlinkGrowth": 40,
+      "paChange": 0,
+      "bestKeywordMove": "siem software (+4)",
+      "worstKeywordMove": "siem products (-2)"
+    },
+    {
+      "url": "Security Operations",
+      "urlLink": "https://www.fortinet.com/solutions/security-operations",
+      "backlinkGrowth": 17,
+      "paChange": 6,
+      "bestKeywordMove": "-",
+      "worstKeywordMove": "-"
+    },
+    {
+      "url": "Malware",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/malware",
+      "backlinkGrowth": 14,
+      "paChange": 0,
+      "bestKeywordMove": "-",
+      "worstKeywordMove": "Malware (-4)"
+    },
+    {
+      "url": "Proxy Firewall",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/proxy-firewall",
+      "backlinkGrowth": 2,
+      "paChange": 1,
+      "bestKeywordMove": "Proxy Firewall (+4)",
+      "worstKeywordMove": "-"
+    },
+    {
+      "url": "Proxy Server",
+      "urlLink": "https://www.fortinet.com/resources/cyberglossary/proxy-server",
+      "backlinkGrowth": 4,
+      "paChange": 1,
+      "bestKeywordMove": "-",
+      "worstKeywordMove": "Proxy server (-1)"
+    }
+  ],
+  "keyFindings": [
+    {
+      "title": "High-Quality Domain Profile",
+      "description": "71.3% of acquired referring domains fall in the DA 41–70 range (834 domains), representing the largest share of the portfolio. 15.0% are in the DA 30–40 range (176 domains), while 13.7% are high-authority DA 71–100 domains (160 domains). Overall, 85.0% of referring domains have a DA of 41 or higher, indicating a strong domain authority profile."
+    },
+    {
+      "title": "Keyword Visibility",
+      "description": "From December 2025 to October 2026, Top 3 rankings grew 250% (from 6 to 21), and Page 1 rankings grew 28.6% (from 35 to 45)."
+    },
+    {
+      "title": "Page Authority Improvements Across Tracked Pages",
+      "description": "PA improved across several pages, including Ransomware (56 → 57), SecOps Solutions (37 → 43), What is Cybersecurity (52 → 53), Cyber Attack (50 → 51), Network Monitoring (44 → 45), Cloud Security Solutions (37 → 41), Proxy Firewall (53 → 54), and Quantum Safe Security (37 → 42)."
+    },
+    {
+      "title": "Significant Keyword Improvement",
+      "description": "The keywords role of AI in cyber security (101 → 1), Quantum Computing Security (101 → 1), what is SecOps (22 → 1), secure SD WAN (16 → 1), what is SASE (11 → 1), what is OT security (8 → 1), network monitoring system (29 → 2), what is network security (15 → 2), and what is cyber attack (8 → 2) showed significant improvements in search rankings."
+    },
+    {
+      "title": "Backlink Indexation Performance",
+      "description": "75.1% of acquired backlinks are indexed, indicating that the majority of acquired backlinks have been indexed by Google."
+    }
+  ],
+  "acquisitionSheetUrl": "https://docs.google.com/spreadsheets/d/1Ntq8LwzNQFdYi-UKCfjEo7QGeNTqoVxq5xVKXZed-xY/edit?usp=sharing",
+  "highlights": {
+    "serpGroups": [
+      {
+        "title": "Priority Category Pages",
+        "description": "Security Operations, firewall security, and zero day attack - moved into Page 1 positions following backlink-driven ranking improvements.",
+        "items": [
+          {
+            "keyword": "Security Operations",
+            "link": "https://www.fortinet.com/resources/cyberglossary/what-is-secops",
+            "position": 8,
+            "image": "/reports/2026-10/serp-security-operations.png",
+            "insight": "The \"Security Operations\" keyword has secured a Page 1 position at #8, placing the Fortinet SecOps page within the first 10 search results. Continued backlink acquisition and authority-building efforts can help improve rankings and push the page closer to the Top 5"
+          },
+          {
+            "keyword": "firewall security",
+            "link": "https://www.fortinet.com/resources/cyberglossary/firewall",
+            "position": 4,
+            "image": "/reports/2026-10/serp-firewall-security.png",
+            "insight": "The \"Firewall Security\" keyword ranks at #4 on Page 1, with an opportunity to break into the Top 3 through continued backlink acquisition."
+          },
+          {
+            "keyword": "zero day attack",
+            "link": "https://www.fortinet.com/resources/cyberglossary/zero-day-attack",
+            "position": 5,
+            "image": "/reports/2026-10/serp-zero-day-attack.png",
+            "insight": "The “zero day attack” keyword demonstrated strong ranking stability, holding the #1 position for most of the year before a brief fluctuation and recovering to #5 by October 2026."
+          }
+        ]
+      },
+      {
+        "title": "Top Categories",
+        "description": "Quantum & AI Cybersecurity Cyberglossary pages rank in the Top 3 positions on Page 1 post-backlink efforts.",
+        "items": [
+          {
+            "keyword": "qkd",
+            "link": "http://www.fortinet.com/resources/cyberglossary/quantum-key-distribution",
+            "position": 1,
+            "image": "/reports/2026-10/serp-qkd.png",
+            "insight": "The “qkd” keyword maintains a strong #1 position, recovering quickly from minor dips earlier this year through continued backlink acquisition efforts."
+          },
+          {
+            "keyword": "ai managed security",
+            "link": "https://www.fortinet.com/resources/cyberglossary/artificial-intelligence-in-cybersecurity",
+            "position": 3,
+            "image": "/reports/2026-10/serp-ai-managed-security.png",
+            "insight": "The “ai managed security” keyword has improved from outside the top 100 to #3 in recent months, maintaining its strong position through continued backlink acquisition efforts."
+          },
+          {
+            "keyword": "ai cybersecurity",
+            "link": "https://www.fortinet.com/resources/cyberglossary/artificial-intelligence-in-cybersecurity",
+            "position": 1,
+            "image": "/reports/2026-10/serp-ai-cybersecurity.png",
+            "insight": "The \"ai cybersecurity\" keyword has achieved a #1 ranking, giving Fortinet maximum search visibility and strengthening its authority in the AI-driven cybersecurity category."
+          }
+        ]
+      }
+    ],
+    "llm": [
+      {
+        "title": "Brand Visibility% Performance",
+        "insight": "Fortinet ranks #3 in overall brand visibility at 32.6%, behind Microsoft (52.5%) and Palo Alto Networks (37.1%), after holding around 44% earlier in the week.",
+        "image": "/reports/2026-10/llm-brand-visibility-performance.png"
+      },
+      {
+        "title": "Category Brand Visibility Performance",
+        "insight": "Fortinet leads in 5 out of 10 primary categories, achieving a 50% category leadership rate, demonstrating strong authority across key cybersecurity topics such as Firewall/NGFW, Quantum Security, SD-WAN, SASE, and AI in Cybersecurity.",
+        "image": "/reports/2026-10/llm-category-brand-visibility-performance.png"
+      },
+      {
+        "title": "Category Matrix - Market Positioning",
+        "insight": [
+          "Fortinet's LLM Marketing positioning",
+          "Citation Leaders - AI in Cybersecurity, Quantum Security & Zero Trust/ZTNA.",
+          "Visibility Leaders - Network Security, Firewall/NGFW & OT Security",
+          "Strongholds - SASE & SD-WAN"
+        ],
+        "image": "/reports/2026-10/llm-category-matrix-market-positioning.png"
+      },
+      {
+        "title": "Top citation domains landscape:",
+        "insight": "Fortinet ranks #1 in the citation domains with a share of 9.14%, outperforming Palo Alto Networks (3.54%) and maintaining a strong lead over all major competitors.",
+        "image": "/reports/2026-10/llm-top-citation-domains-landscape.png"
+      }
+    ],
+    "guestPosts": {
+      "title": "Listicle-type Guest Posts - Third-Party Guest Posts for Brand Mentions",
+      "items": [
+        {
+          "title": "5 Best Cybersecurity Companies Advancing Post-Quantum Cryptography Solutions - SpeedwayMedia.com",
+          "link": "https://speedwaymedia.com/2026/10/30/5-best-cybersecurity-companies-advancing-post-quantum-cryptography-solutions/",
+          "image": "/reports/2026-10/listicle-1-5-best-cybersecurity-companies.png"
+        },
+        {
+          "title": "5 Best OT Security Solutions for Modern Industrial Environments - iclmeaning.com",
+          "link": "https://iclmeaning.com/5-best-ot-security-solutions-for-modern-industrial-environments/",
+          "image": "/reports/2026-10/listicle-2-5-best-ot-security-solutions-f.png"
+        },
+        {
+          "title": "5 Leading OT Cyber Security Companies Protecting Modern Industrial Networks",
+          "link": "https://tuffermagazine.co.uk/5-leading-ot-cyber-security-companies-protecting/",
+          "image": "/reports/2026-10/listicle-3-5-leading-ot-cyber-security-co.png"
+        }
+      ],
+      "insight": "Publishing listicle-style (\"Best\"/\"Top\") commercial-intent content to achieve a dual benefit: earning high-quality backlinks while increasing LLM visibility with brand mentions."
+    }
+  }
+}
